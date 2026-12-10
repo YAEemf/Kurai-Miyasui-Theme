@@ -26,4 +26,4 @@ PCB Theme（１種類）:
 
 |  |  |
 | --- | --- |
-| **Kurai Miyasui 2 PCB**<br> | ![Kurai Miyasui 2 PCB (Off-World) - PCB](screenshots/Kurai_Miyasui_2_PCB_pcb.png) |
+| **Kurai Miyasui 2 PCB**<br> | ![Kurai Miyasui 2 PCB (Off-World) - PCB](screenshots/Kurai_Miyasui_2_PCB_pcb_80.png) |
