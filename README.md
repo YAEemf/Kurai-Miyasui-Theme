@@ -1,6 +1,6 @@
 KiCad Color : Kurai Miyasui Theme
 ----
-・ブレードランナーとお気に入りの文房具色を意識した自炊ダークテーマ  
+・ブレードランナーとお気に入りの文房具色を意識したKiCadダークテーマ  
 ・ダークテーマなのに視認性が良い（気がする）  
 
 ![Kurai Miyasui - Schematic Editor / PCB Editor](Screenshot%202026-12-10%20184814.png)
