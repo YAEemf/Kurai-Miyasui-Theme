@@ -5,8 +5,13 @@ KiCad Color : Kurai Miyasui Theme
 
 ![Kurai Miyasui - Schematic Editor / PCB Editor](Screenshot%202026-12-10%20184814.png)
 
-回路エディター:
+回路用テーマ：４種類  
+PCB用テーマ：１種類
+
+回路エディター用（４種類）:
 ----
+PCBエディターに回路用のThemeを適用すると色が薄くなるので注意！  
+必ず **Kurai Miyasui 2 PCB** を適用
 |  |  |
 | --- | --- |
 | **Kurai Miyasui 2**<br>標準 | ![Kurai Miyasui 2 (Off-World) - Schematic](screenshots/Kurai_Miyasui_2_sch.png) |
@@ -14,8 +19,9 @@ KiCad Color : Kurai Miyasui Theme
 | **Kurai Miyasui**<br>青っぽい | ![Kurai Miyasui (Tyrell) - Schematic](screenshots/Kurai_Miyasui_sch.png) |
 | **Kurai Miyasui 3**<br>さらに蒼い | ![Kurai Miyasui 3 (Voight-Kampff) - Schematic](screenshots/Kurai_Miyasui_3_sch.png) |
 
-PCB Theme:
+PCB Theme（１種類）:
 ----
+4層以上の多層でも線が見やすいように若干回路より明るめ  
 高コントラスト版はそのうち作るかも
 
 |  |  |
